@@ -279,6 +279,7 @@
     <ClInclude Include="External\stb\stb_image.h" />
     <ClInclude Include="framework.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="Proxy\GenerateProxyExports.py" />
     <ClInclude Include="Proxy\ProxyExports.h" />
   </ItemGroup>
   <ItemGroup>
