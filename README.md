@@ -41,7 +41,7 @@ AutoTheater-MCC is only compatible with Halo Reach: Custom Game Browser and Cust
 
 ## Credits and Acknowledgments
 
-- **[AlphaRing](https://github.com/WinterSquire/AlphaRing):** For the foundational DLL proxy architecture and export definitions.
+- **[AlphaRing](https://github.com/WinterSquire/AlphaRing):** Conceptual inspiration for the DLL proxy injection approach using wtsapi32.dll.
 
 - **[Mjolnir-Forge-Editor](https://github.com/Waffle1434/Mjolnir-Forge-Editor):** For the initial inspiration and proof-of-concept regarding Halo engine memory manipulation, which served as the primary motivation for this project.
 
